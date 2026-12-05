@@ -1,0 +1,7 @@
+build/
+logs/
+reports/
+*.exe
+*.o
+__pycache__/
+*.pyc
